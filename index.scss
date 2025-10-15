@@ -1,0 +1,114 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    // background-color: darkslategray;
+}
+
+body{
+    background-color: darkslategray;
+}
+
+.main{
+    width: 100%;
+    height: 100vh;
+    color: #f3f3f3b2;
+    background-color: darkslategrey;
+    padding-right: 35px;
+    padding-left: 35px;
+    padding-top: 33px;
+    header{
+        border: 1px solid;
+    }
+    .aside{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        // justify-content: center;
+        height: 100vh;
+        gap: 2em;
+        background-color: darkslategrey;
+        .right{
+            text-align:justify ;
+            display: flex;
+            width: 100%;
+            gap: 1em;
+            // justify-content: center;
+            // align-items: center;
+            .name{
+                font-family: cooper black;
+                font-size: 26px;
+                padding-bottom: 10px;
+            }
+                img{
+                    width: 130px;
+                    height: 130px;
+                    border-radius: 100px;
+                }
+                
+            }
+            .left{
+                width: 100%;
+                line-height: 27px;
+                text-align:justify ;
+            display: flex;
+            flex-direction: column;
+            gap: 2em;
+         }
+
+         .contact{
+            padding: 20px 0;
+            width: 100%;
+            .top{
+                padding-bottom: 20px;
+                display: flex;
+                justify-content: center;
+                font-family: cooper black;
+            }
+
+            .social{
+                width: 100%;
+                display: flex;
+                justify-content: center;
+                gap: 2em;
+                flex-direction: column;
+                .wh{
+                    background-color: #064c45;
+                }
+                .fb{
+                    background-color: darkblue;
+                }
+                .ig{
+                    background-color: black;
+                }
+                .so{
+                    display: flex;
+                    border-radius: 50px;
+                    padding: 8px 13px;
+                    align-items: center;
+                    width: 100%;
+                    justify-content: space-between;
+                    img{
+                        width: 60px;
+                        border-radius: 100px;
+                        height: 60px;
+                    }
+                    a{
+                        text-align: center;
+                        color: #f3f3f3b2;
+                        text-decoration: none;
+                        font-family: cooper black;
+
+                        &:hover{
+                            font-size: large;
+                            color: yellow;
+                            transition: 0.1s;
+                        }
+                    }
+                }
+            }
+         }
+     }
+}
